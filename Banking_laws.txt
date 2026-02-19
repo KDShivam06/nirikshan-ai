@@ -1,0 +1,5 @@
+RULE 114B (INCOME TAX): Any cash deposit aggregating to ₹50,000 or more in a single day requires the depositor to submit their PAN card.
+STRUCTURING DEFINITION: 'Structuring' or 'Smurfing' is the act of breaking down a large sum of money into smaller transactions (typically just below reporting thresholds like ₹50,000) to evade regulatory detection.
+PMLA 2002 (LAYERING): Layering involves moving funds through multiple accounts or financial instruments (like Crypto, Stocks, or Shell Companies) to distance them from their illegal source.
+RBI RED FLAG (CRYPTO): High-velocity transfers from a savings account to a Virtual Asset Service Provider (VASP) or Crypto Exchange, especially immediately after receiving funds, is a high-risk money laundering indicator.
+RBI RED FLAG (MULE ACCOUNTS): An account that receives funds from multiple unrelated third parties (P2P) and immediately transfers the bulk of the balance to a single external beneficiary is indicative of a 'Money Mule'.
